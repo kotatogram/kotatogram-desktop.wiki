@@ -5,6 +5,7 @@ This wiki contains some information about fork that might be useful for you.
 
 ## Features
 * [Custom text replaces](https://github.com/kotatogram/kotatogram-desktop/wiki/Custom-text-replaces)
+* [Mention users by name](https://github.com/kotatogram/kotatogram-desktop/wiki/Mention-user-by-name)
 
 ## Resources used in this wiki
 * Flag icons: [GoSquared's Flag Icon Set](https://github.com/gosquared/flags)
