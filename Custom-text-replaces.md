@@ -1,4 +1,4 @@
-[![Russia](https://user-images.githubusercontent.com/2903496/73591625-0b4bf580-4502-11ea-9992-dbfb951dfb75.png) На русском](https://github.com/kotatogram/kotatogram-desktop/wiki/%D0%A1%D0%B2%D0%BE%D0%B8-%D0%B0%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D1%8B-%D1%82%D0%B5%D0%BA%D1%81%D1%82%D0%B0)
+[![Russia](https://user-images.githubusercontent.com/2903496/73591625-0b4bf580-4502-11ea-9992-dbfb951dfb75.png) На русском](/kotatogram/kotatogram-desktop/wiki/%D0%A1%D0%B2%D0%BE%D0%B8-%D0%B0%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D1%8B-%D1%82%D0%B5%D0%BA%D1%81%D1%82%D0%B0)
 
 **Custom text replaces** is the JSON settings feature that allows you to set your own text replaces, such as `:shrug:` to `¯\_(ツ)_/¯`. Feature has been added in Kotatogram 1.1.6.
 
